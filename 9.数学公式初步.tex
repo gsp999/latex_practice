@@ -1,0 +1,97 @@
+\documentclass{article}
+\usepackage{ctex}
+  % 支持中文排版
+\usepackage{amsmath}
+
+\begin{document}
+
+\section{简介}
+\LaTeX 将排版的内容分为文本模式和数学模式，文本模式用于普通排版，数学模式用于数学公式排版
+
+\section{行内公式}
+\subsection{美元符号}
+交换律是 $a+b=b+a$ ,如 $1+2=2+1$
+
+\subsection{小括号}
+交换律是 \(a+b=b+a\),如\(1+2=2+1\)
+
+\subsection{math 环境}
+交换律是 \begin{math}
+    a+b=b+a
+\end{math}
+如 \begin{math}
+    1+2=2+1
+\end{math}
+
+\section{上下标}
+\subsection{上标} %用^来表示上标
+$3x^2 - x + 2 = 0$ \par
+$3x^20 - x + 2 =0$ \par
+$3x^{20} - x + 2 =0$ \par
+$3x^{x^2+2} - x +2 =0$ \par
+\subsection{下标} %用下划线表示下标
+$a_0,a_1,a_2,..., a_{200}$
+
+\section{希腊字母}
+$\alpha$
+$\beta$
+$\gamma$
+$\epsilon$
+$\pi$
+$\omega$
+
+$\Gamma$
+$\Delta$
+$\Theta$
+$\Pi$
+$\Omega$
+
+\section{数学函数} % $\数学符号$
+$\log$
+$\sin$
+$\cos$
+$\arcsin$
+$\arccos$
+$\ln$
+$\sin^2 x + \cos^2 x = 1$
+
+$y = \sin^{-1} x$
+$y = \log_2 x$
+$y = \ln x$
+$\sqrt{x^2+1}$
+$\sqrt[root]{arg}$
+
+\section{分式}  % 用 / 或者 \frac{上}{下}
+大约是原体积的 $3/4$
+大约是原体积的 $\frac{x}{4}$
+
+\section{行间公式}
+\subsection{美元符号}
+交换律是 
+$$a+b=b+a$$
+\subsection{中括号}
+交换律是
+\[a+b=b+a\]
+
+\subsection{displaymath 环境}
+\begin{displaymath}
+    a+b=b+a
+\end{displaymath}
+
+\subsection{自动编号公式 equation 环境}
+加法交换律见式子 \ref{1}
+\begin{equation}
+    a+b=b+a \label{1}
+\end{equation}
+
+乘法交换律见式子 \ref{2}
+\begin{equation}
+    ab=ba \label{2}
+\end{equation}
+\subsection{不编号公式 equation* 环境}
+交换律见式子 
+\begin{equation*}
+    a+b=b+a 
+\end{equation*}
+
+\end{document}

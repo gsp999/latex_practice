@@ -1,0 +1,21 @@
+%导言区,'%'是注释的意思
+\documentclass{article}%article, report, letter, book
+
+\title{My first Document}
+\author{GSP}
+\date{\today}
+
+%正文区
+\begin{document}
+    \maketitle
+    Hello World!
+    Let $f(x)$ be defined by the formula
+    $f(x)=3x^2+x-1$
+    %在“$”符号里面的表示的是数学模式，在“$”符号之外表示文本模式
+    
+    Let $g(x)$ be defined by the formula:
+    $$g(x)=x^2+2x+3$$
+    %两个“$$”同样表示的是数学模式但是会另起一行。
+    %在latex里面，无论空多少行，最终呈现为都只是另起一行
+\end{document}
+

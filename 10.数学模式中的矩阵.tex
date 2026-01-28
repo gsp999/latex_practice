@@ -1,0 +1,131 @@
+\documentclass{article}
+\usepackage{ctex}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{yhmath}
+\begin{document}
+\[  %用转义中括号包裹
+% 无括号矩阵
+\begin{matrix}   %矩阵环境，用&分隔列，用\\分隔行
+0 & 1 \\
+1 & 0
+\end{matrix}
+\quad
+% 小括号矩阵（自动包裹小括号）
+\begin{pmatrix}
+0 & i \\
+-i & 0
+\end{pmatrix}
+\quad
+% 中括号矩阵（自动包裹中括号）
+\begin{bmatrix}
+0 & 1 \\
+1 & 0
+\end{bmatrix}
+\quad
+%竖线矩阵
+\begin{vmatrix}
+0 & 1 \\
+1 & 0
+\end{vmatrix}
+\quad
+%双竖线矩阵
+\begin{Vmatrix}
+0 & 1 \\
+1 & 0
+\end{Vmatrix}
+\]
+
+% 带上下标的小括号矩阵
+\[
+A = \begin{pmatrix}
+a_{11}^2 & a_{12}^2 & a_{13}^2 \\
+0 & a_{22} & a_{23} \\
+0 & 0 & a_{33}
+\end{pmatrix}
+\]
+
+%常用省略号：\dots（水平点） \vdots(垂直点) \ddots（倾斜点）
+\[
+A = \begin{bmatrix}
+a_{11} & \dots & a_{1n} \\
+       & \ddots & \vdots \\
+0      &       & a_{nn}
+\end{bmatrix}_{n \times n}
+\]
+
+%嵌套矩阵
+\[
+\begin{pmatrix}
+% 第一块矩阵（左上角）
+\begin{matrix} 1&0 \\ 0&1 \end{matrix} & 
+\Large 0 \\ % 右上角的大零块 %注意，应该要用下方的才是正确的
+% 左下角的大零块
+\text{\Large 0} & 
+% 右下角的矩阵块
+\begin{matrix} 1&0 \\ 0&-1 \end{matrix}
+\end{pmatrix}
+\]
+
+%三角矩阵，简单了解一下
+\[
+\begin{pmatrix}
+a_{11} & a_{12} & \dots & a_{1n} \\
+       & a_{22} & \dots & a_{2n} \\
+       &        & \ddots & \vdots \\
+\multicolumn{3}{c}{\raisebox{1.3ex}[0pt]{\Huge 0}} & a_{nn}
+\end{pmatrix}
+\]
+
+%跨行省略号
+\[
+\begin{pmatrix}
+1 & \frac{1}{2} & \dots & \frac{1}{n} \\
+\hdotsfor{4} \\ % 跨4列的省略号
+m & \frac{m}{2} & \dots & \frac{m}{n}
+\end{pmatrix}
+\]
+
+%行内小矩阵
+复数 $z = (x,y)$ 也可用矩阵
+\(
+\left( % 手动添加左括号
+\begin{smallmatrix}
+x & -y \\ y & x
+\end{smallmatrix}
+\right) % 手动添加右括号
+\)
+来表示。
+
+%array环境（类似于表格环境tabular）
+\[
+\begin{array}{r|r} % 列格式：右对齐+竖线+右对齐
+\frac{1}{2} & 0 \\ % 修正分式格式
+\hline % 横线分隔
+0 & -\frac{a}{bc} % 修正分式格式
+\end{array}
+\]
+
+%复杂矩阵
+\[
+% 外层array：控制整体列格式（c=居中，@{}用于消除列间距，\hspace{-5pt}缩小间隔）
+\begin{array}{c@{\hspace{-5pt}}l} % 第1列居中，第2列左对齐，列间缩小间距
+% 第1行第1列：仅用于占位（配合外层array排版）
+& 
+% 内层array：分块矩阵主体，列格式为"ccc|ccc"（3个居中列+竖线+3个居中列）
+\left( % 手动添加左括号，包裹内层array
+\begin{array}{ccc|ccc}
+a & \dots & a & b & \dots & b \\ % 第1行：a块+竖线+b块
+& \ddots & \vdots & \vdots & \adots & \\ % 第2行：省略号（\adots为斜向省略号）
+&        & a & b \\ % 第3行：a块右下角元素 + b块元素
+\hline % 横线分隔上下分块
+&        &   & c & \dots & c \\ % 第4行：c块元素
+&        &   & \vdots & & \vdots \\ % 第5行：c块省略号
+% 合并3列，用\raisebox调整大0的垂直位置，实现左下区域大零块
+\multicolumn{3}{c|}{\raisebox{2ex}[0pt]{\Huge 0}} & & \dots & c 
+\end{array}
+\right) % 手动添加右括号，闭合矩阵
+\end{array}
+\]
+
+\end{document}

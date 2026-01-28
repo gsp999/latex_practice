@@ -1,0 +1,21 @@
+%导言区
+\documentclass{article}
+%中文的处理模式：保证文件编码模式为UTF8，并且用usepackage命令引入ctex宏包（支持中文）
+\usepackage{ctex}
+
+%自定义快捷新命令，原来要打出90°，需要90^\circ，而定义之后只需要90\degree。
+\newcommand{\degree}{^\circ}
+
+\title{\heiti 杂谈勾股定理} %定义字体，用"\"+拼音即可定义
+\author{\kaishu 张三}
+\date{\today}
+
+%正文区
+\begin{document}
+    \maketitle %会把上面定义的title，author，date排版出来。
+    勾股定理：设直角三角形$ABC$，其中$\angle C=90\degree$，则有：
+    \begin{equation}  %这个环境的效果就是会另起一行写公式，并且会附上公式编号（1），$$就是无编号版的
+    AB^2=BC^2+AC^2
+    \end{equation}
+\end{document}
+    

@@ -1,0 +1,30 @@
+\documentclass{article}
+\usepackage{ctex}
+\usepackage{graphicx}
+
+\begin{document}
+    \LaTeX 中的插图见图 \ref{fig-01}：
+    \begin{figure}[h]        %图片的浮动体控制环境 []中的是插图位置，h:here，t:top,b:bottom,p:page另开一页,默认是t
+        \centering %让环境中的插图居中排版
+        \includegraphics[scale=0.2]{C:/Users/GSP/Pictures/Screenshots/03.png}
+        \caption{相分离运输} \label{fig-01} %设置插图的标题，且带有编号，如图1，这样的 
+    \end{figure}
+
+    \LaTeX 中的表格见表 \ref{table-03} %交叉引用标签, 此处、ref{fig-03}即为1 
+    \begin{table}[h] %表格的浮动体控制环境
+        \centering %让环境中的表格居中排版
+        \caption{成绩单} \label{table-03} %设置标签
+
+        \begin{tabular}{ | l | c | c | c | p{1.5cm}|} \hline 
+        姓名 & 语文 & 数学 & 英语 & 备注 \\
+        \hline  
+        张三 & 87 & 100 & 93 & 优秀 \\
+        \hline
+        李四 & 75 & 99 & 59 & 需要补考，时间另行通知 \\
+        \hline
+        王五 & 95 & 100 & 100 & 优秀 \\
+        \hline
+    \end{tabular}
+    \end{table}
+    
+\end{document}

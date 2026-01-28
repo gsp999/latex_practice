@@ -1,0 +1,15 @@
+\documentclass{article}
+\usepackage{ctex}
+% 指定文献样式（以 IEEE 为例，需提前安装 IEEEtran.bst）
+\bibliographystyle{IEEEtran} 
+\begin{document}
+% 第一次引用
+当代青年情绪消费的特征已被大量研究证实\cite{Smith2020}。
+% 第二次引用同一文献
+后续研究进一步验证了这一结论\cite{Smith2020}。
+% 引用多篇文献（含重复）
+综合多项研究来看\cite{Smith2020, Wang2021}，情绪消费与青年价值观强相关。
+
+% 插入参考文献列表（自动读取 .bib 文件并排序编号）
+\bibliography{13test} % mybibfile 是你的 .bib 文件名（不带后缀）
+\end{document}

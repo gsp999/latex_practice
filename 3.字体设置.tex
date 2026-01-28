@@ -1,0 +1,126 @@
+% ==============================
+% LaTeX 字体属性说明
+% ==============================
+% 在 LaTeX 中，一个字体有 5 种属性：
+%
+% 1. 字体编码
+%    - 正文字体编码：OT1、T1、EU1 等
+%    - 数学字体编码：OML、OMS、OMX 等
+%
+% 2. 字体族
+%    - 罗马字体：笔画起始处有装饰
+%    - 无衬线字体：笔画起始处无装饰
+%    - 打字机字体：每个字符宽度相同，又称等宽字体
+%
+% 3. 字体系列
+%    - 粗细
+%    - 宽度
+%
+% 4. 字体形状
+%    - 直立
+%    - 斜体
+%    - 伪斜体
+%    - 小型大写
+%
+% 5. 字体大小
+% ==============================
+
+%导言区
+\documentclass{article}
+\usepackage{ctex}
+%建议：在文档前用newcommand命令以简洁的形式定义好需要用的字体大小等
+\newcommand{\myfond}{\textbf{\textsf{Fancy Text}}}
+
+% 正文区（文稿区）
+\begin{document}
+    % 字体族设置（罗马字体、无衬线字体、打字机字体）
+    % \textrm{} 命令：临时切换到罗马字体（衬线字体）
+    % \textsf{} 命令：临时切换到无衬线字体
+    % \texttt{} 命令：临时切换到打字机字体（等宽字体）
+    \textrm{Roman Family} \textsf{Sans Serif Family} \texttt{Typewriter Family}
+
+    % 另一种字体族切换方式：声明式命令（作用域到下一个声明或环境结束）
+    % \rmfamily：声明后续文本使用罗马字体
+    % \sffamily：声明后续文本使用无衬线字体
+    % \ttfamily：声明后续文本使用打字机字体
+    \rmfamily Roman Family {\sffamily Sans Serif Family} {\ttfamily Typewriter Family}
+
+    % 使用 \sffamily 声明式命令，后续文本切换为无衬线字体
+\sffamily who are you? you find self on everyone around. take you as the same as others!
+
+% 使用 \ttfamily 声明式命令，后续文本切换为打字机字体（等宽字体）
+\ttfamily Are you wiser than others? definitely no. in some ways, may it is true. What can you achieve? a luxurious house? a brilliant car? an admirable career? who knows?
+
+
+% ==============================
+% 字体系列设置（粗细、宽度）
+% ==============================
+% \textmd{}：文本式命令，仅作用于花括号内的内容，设置为中等粗细
+% \textbf{}：文本式命令，仅作用于花括号内的内容，设置为粗体
+\textmd{Medium Series} \textbf{Boldface Series}
+
+% \mdseries：声明式命令，作用于后续所有文本，直到遇到下一个声明
+% \bfseries：声明式命令，作用于后续所有文本，直到遇到下一个声明
+\mdseries Medium Series {\bfseries Boldface Series}
+
+% ==============================
+% 字体形状设置（直立、斜体、伪斜体、小型大写）
+% ==============================
+% \textup{}：文本式命令，仅作用于花括号内的内容，设置为直立形状
+% \textit{}：文本式命令，仅作用于花括号内的内容，设置为斜体
+% \textsl{}：文本式命令，仅作用于花括号内的内容，设置为伪斜体（倾斜）
+% \textsc{}：文本式命令，仅作用于花括号内的内容，设置为小型大写
+\textup{Upright Shape} \textit{Italic Shape}
+\textsl{Slanted Shape} \textsc{Small Caps Shape}
+
+% \upshape：声明式命令，作用于后续所有文本，设置为直立形状
+% \itshape：声明式命令，作用于后续所有文本，设置为斜体
+% \slshape：声明式命令，作用于后续所有文本，设置为伪斜体
+% \scshape：声明式命令，作用于后续所有文本，设置为小型大写
+\upshape Upright Shape {\itshape Italic Shape} {\slshape Slanted Shape} {\scshape Small Caps Shape}
+
+%中文字体
+{\songti 宋体}
+{\heiti 黑体}
+{\fangsong 仿宋}
+{\kaishu 楷书}
+
+% ==============================
+% 字体大小设置（声明式命令）
+% ==============================
+% LaTeX 提供一系列声明式命令来设置字体大小
+% 这些命令直接作用于后续所有文本，直到遇到下一个大小声明或环境结束
+% 若需局部生效，可将内容放在花括号 {} 内形成分组
+
+\tiny Hello\\
+\scriptsize Hello\\
+\footnotesize Hello\\
+\small Hello\\
+\normalsize Hello\\  % 文档默认的正常字体大小
+\large Hello\\
+\Large Hello\\
+\LARGE Hello\\
+\huge Hello\\
+\Huge Hello\\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{document}

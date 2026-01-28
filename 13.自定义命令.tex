@@ -1,0 +1,25 @@
+\usepackage{ctex}
+%\newcommand可以是简单的字符串替换，例如：
+%使用\PRC 相当于People's Republic of \emph{China}这串内容
+\newcommand\PRC{People's Republic of \emph{China}}
+%\newcommand也可以使用参数
+%参数个数可以有1~9个，#1，#2表示第1、2个参数
+\newcommand\loves[2]{#1 喜欢 #2}%#1表示第一个参数，#2表示第二个参数
+%整体就是参数一喜欢参数二
+%参数采用位置参数，第二个传入的参数即为#2
+\newcommand\hatedby[2]{#2 不受 #1 喜欢}
+%\newcommand的参数可以有默认值
+%指定参数个数的同时指定了首个参数的默认值
+%第一个参数就成为你了可选的参数(要使用中括号指定)，比如：
+\newcommand\love[3][喜欢]{#2#1#3}%[3]表示有3个参数，第一个参数的默认值是“喜欢”
+%正文区
+\begin{document}
+\PRC
+
+\loves{猫}{鱼}
+
+\hatedby{猫}{萝卜}
+
+\love[最爱]{猫}{鱼}
+
+\end{document}

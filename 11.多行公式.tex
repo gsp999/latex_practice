@@ -1,0 +1,52 @@
+\documentclass{ctexart}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\begin{document}
+\begin{gather}
+    %gather 和 gather*环境（可以使用\\换行） 用于多行公式
+    % gatrher带编号 gather*不带编号
+    a + b = b + a \\
+    ab ba
+\end{gather}
+
+\begin{gather*}
+    a + b = b + a \\
+    ab ba
+\end{gather*}
+
+\begin{gather}
+    3^2 + 4^2 = 5^2 \notag \\ %\notag表示不要标签编号
+    a^2 + b^2 = c^2
+\end{gather}
+
+% align 和align* 环境（用 & 进行对齐） 用于对其多个公式
+% 带编号
+\begin{align}
+x &= t + \cos t + 1 \\ % &符号用于对齐位置
+y &= 2\sin t
+\end{align}
+
+% 不带编号
+\begin{align*}
+x &= t & x &= \cos t & x &= t \\
+y &= 2t & y &= \sin(t+1) & y &= \sin t
+\end{align*}
+
+% split环境（基于align的对齐方式，公式编号居中） 用于单个公式，但是要连等
+\begin{equation}
+\begin{split}
+\cos 2x &= \cos^2 x - \sin^2 x \\
+&= 2\cos^2 x - 1
+\end{split}
+\end{equation}
+
+% cases环境（用&分隔表达式与条件） 也就是分段函数的表达形式
+\begin{equation}
+D(x) = 
+\begin{cases} 
+1, & \text{如果 } x \in \mathbb{Q}; \\  % \in 命令输出属于符号  \text{}命令用于输出临时文本模式
+0, & \text{如果 } x \in \mathbb{R} \setminus \mathbb{Q}. % \mathbb{}用于输出花体字符
+\end{cases}
+\end{equation}
+\end{document}

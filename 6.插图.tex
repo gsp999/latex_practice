@@ -1,0 +1,37 @@
+% ==============================
+% 导言区：文档基础配置
+% ==============================
+% 1. 文档类选择：ctexart 是 CTeX 宏包提供的中文文章类，支持中文排版
+%    可选的中文文档类还有 ctexbook（书籍）、ctexrep（报告）
+\documentclass{ctexart}
+
+% 2. 加载图片处理宏包：graphicx 是 LaTeX 处理图片的核心宏包
+%    支持插入 EPS、PDF、PNG、JPEG、BMP 等格式的图片
+\usepackage{graphicx}
+
+% 3. 设置图片搜索路径（可选但推荐）
+%    告诉 LaTeX 去当前目录下的 figures/ 和 pics/ 子目录里找图片
+%    这样插入图片时只需写文件名，不用写完整路径
+\graphicspath{
+    % 场景1：Windows系统绝对路径（重点：用 / 分隔，不是 \）
+    {C:/Users/GSP/Pictures/Screenshots/}
+    % 场景2：Mac/Linux系统绝对路径
+    % {/Users/你的用户名/Documents/pics/},  % Mac/Linux示例路径
+    % 场景3：可同时加相对路径（优先级：先找绝对路径，再找相对路径）
+   %{figures/}  % 当前目录的figures子文件夹
+}
+
+% ==============================
+% 正文区（文稿区）
+% ==============================
+\begin{document}
+    % 插入标题文本
+    \LaTeX{}中的插图:
+
+    % 4. 插入图片的核心命令：\includegraphics[<选项>]{<文件名>（可以在这里写绝对路径或者相对路径来获取图片）}
+    %    这里省略了选项，仅指定文件名 "lion"
+    %    LaTeX 会自动去 \graphicspath 设置的路径里寻找 lion.png/lion.jpg 等图片
+    \includegraphics[scale=0.5]{01}
+    \includegraphics[scale=0.2]{02} 
+    \includegraphics[width=2cm]{02}
+\end{document}
